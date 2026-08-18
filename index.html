@@ -10,9 +10,140 @@
 /* Стили пиши здесь :) */
 
 
-</style>
+
+        /* Общие настройки страницы */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fff5f5;
+            color: #4a3728;
+        }
+
+        /* Шапка сайта */
+        header {
+            background-color: #ffb7c5;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            color: #ff4081;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px #ffffff;
+        }
+
+        header p {
+            color: #6d4c41;
+            font-style: italic;
+            margin-top: 5px;
+        }
+
+        /* Главный контейнер */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Сетка для карточек пончиков */
+        .donut-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        /* Стиль карточки */
+        .donut-card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            border: 2px solid #ffe3e8;
+        }
+
+        .donut-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 64, 129, 0.2);
+        }
+
+        /* Имитация картинки (заглушка с ярким цветом) */
+        .donut-image {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        /* Разные цвета для разных пончиков */
+        .img-pink { background-color: #ffccd5; }
+        .img-chocolate { background-color: #d7ccc8; }
+        .img-yellow { background-color: #fff9c4; }
+
+        /* Описание внутри карточки */
+        .donut-info {
+            padding: 20px;
+        }
+
+        .donut-info h3 {
+            font-size: 1.5rem;
+            color: #d81b60;
+            margin-bottom: 10px;
+        }
+
+        .donut-info p {
+            font-size: 0.95rem;
+            color: #757575;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #4e342e;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        /* Кнопка заказа */
+        .btn-order {
+            background-color: #ff4081;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .btn-order:hover {
+            background-color: #f50057;
+        }
+
+        /* Подвал сайта */
+        footer {
+            background-color: #4e342e;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+    </style>
 <body>
    <h1>Мир пончиков</h1>
-   <img src="/uploads/2023/02/donut.png">
+   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR85ygfD2mcTUifqFkG85AK37Gik-IbHEse0KLRo6YI0A&s=10">
 </body>
 </html>
